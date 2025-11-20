@@ -14,9 +14,14 @@ export default function ProductsPage() {
         </div>
 
         <div className="relative z-10 flex h-full items-center justify-center px-4">
-          <h1 className="text-center text-4xl font-serif font-semibold tracking-tight text-white sm:text-5xl">
-            Tuotteet
-          </h1>
+          <div className="mx-auto max-w-3xl text-center text-white">
+            <h1 className="text-4xl font-serif font-medium tracking-[0.08em] sm:text-5xl">
+              Tuotteet
+            </h1>
+            <p className="mt-4 text-sm leading-relaxed text-slate-100 sm:text-base">
+              Valikoituja tuotteita lihashuollon ja rentoutumisen tueksi hieronnan rinnalle.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -43,17 +48,16 @@ export default function ProductsPage() {
           {/* Tuote 1 – Hierontasauva */}
           <article className="grid gap-8 border-t border-slate-200 pt-10 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1.6fr)]">
             {/* Kuva – rajataan korkeus samaksi kuin alemmassa tuotteessa */}
-                    <div className="h-72 overflow-hidden rounded-xl bg-slate-100 sm:h-80">
-                          <img
-                              src="/images/Esimerkkituotesauva.jpg"
-                              alt="Hierontasauva"
-                              className="h-full w-full object-cover object-center"
-                        />
-                    </div>
-
+            <div className="h-72 overflow-hidden rounded-xl bg-slate-100 sm:h-80">
+              <img
+                src="/images/Esimerkkituotesauva.jpg"
+                alt="Hierontasauva"
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
 
             <div>
-              <h2 className="text-2xl font-semibold tracking-tight">
+              <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
                 Hierontasauva – Tehokas apuväline lihashuoltoon
               </h2>
 
@@ -71,16 +75,15 @@ export default function ProductsPage() {
               </div>
 
               <p className="mt-5 text-base font-semibold text-slate-900">
-  Hinta: 29,90 €
-</p>
+                Hinta: 29,90 €
+              </p>
 
-<a
-  href="mailto:matti@hierontapartio.fi?subject=Tilaan hierontasauvan"
-  className="mt-3 inline-flex rounded-full bg-rose-500 px-5 py-2 text-sm font-medium text-white shadow-sm hover:bg-rose-600"
->
-  Tilaa tuote
-</a>
-
+              <a
+                href="mailto:matti@hierontapartio.fi?subject=Tilaan hierontasauvan"
+                className="mt-3 inline-flex rounded-full bg-rose-500 px-5 py-2 text-sm font-medium text-white shadow-sm hover:bg-rose-600"
+              >
+                Tilaa tuote
+              </a>
             </div>
           </article>
 
@@ -95,7 +98,7 @@ export default function ProductsPage() {
             </div>
 
             <div>
-              <h2 className="text-2xl font-semibold tracking-tight">
+              <h2 className="text-2xl font-semibold tracking-tight text-slate-900">
                 Hierontaöljy – Luonnollinen ja rentouttava
               </h2>
 
@@ -113,17 +116,17 @@ export default function ProductsPage() {
                   Sopii sekä ammattilaisten käyttöön että kotihierontaan.
                 </p>
               </div>
-<p className="mt-5 text-base font-semibold text-slate-900">
-  Hinta: 19,90 €
-</p>
 
-<a
-  href="mailto:matti@hierontapartio.fi?subject=Tilaan hierontaöljyn"
-  className="mt-3 inline-flex rounded-full bg-rose-500 px-5 py-2 text-sm font-medium text-white shadow-sm hover:bg-rose-600"
->
-  Tilaa tuote
-</a>
+              <p className="mt-5 text-base font-semibold text-slate-900">
+                Hinta: 19,90 €
+              </p>
 
+              <a
+                href="mailto:matti@hierontapartio.fi?subject=Tilaan hierontaöljyn"
+                className="mt-3 inline-flex rounded-full bg-rose-500 px-5 py-2 text-sm font-medium text-white shadow-sm hover:bg-rose-600"
+              >
+                Tilaa tuote
+              </a>
             </div>
           </article>
         </div>

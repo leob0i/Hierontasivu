@@ -16,12 +16,12 @@ export default function HieronnatPage() {
 
         <div className="relative z-10 flex h-full items-center justify-center px-4">
           <div className="text-center text-white">
-            <h1 className="text-4xl font-serif font-semibold tracking-tight sm:text-5xl">
+            <h1 className="text-4xl font-serif font-medium tracking-[0.08em] sm:text-5xl">
               Hieronnat ja hinnat
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed sm:text-base">
-              Yksilöllistä, ammattitaitoista hierontaa lihasjännityksiin,
-              palautumiseen ja rentoutumiseen – juuri sinun tarpeidesi mukaan.
+              Valitse kehollesi sopiva hieronta – rauhalliseen rentoutumiseen,
+              palautumiseen tai pitkäaikaisten jumien hoitoon.
             </p>
           </div>
         </div>
@@ -33,14 +33,14 @@ export default function HieronnatPage() {
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-rose-400">
             Hieronnat
           </p>
-          <h2 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">
+          <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
             Valitse juuri sinulle sopiva hoito
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-slate-800 sm:text-base">
-            Kaikki hieronnat suunnitellaan yksilöllisesti sen mukaan, missä
+            Jokainen hoito suunnitellaan yksilöllisesti sen mukaan, missä
             kireydet tuntuvat ja miten kehosi kuormittuu arjessa. Alta löydät
-            yhdeksän erilaista hoitoa, keston, hinnan ja kuvauksen siitä, kenelle
-            hoito sopii parhaiten.
+            yhdeksän erilaista hoitoa selkeästi esitettynä – keston, hinnan ja
+            käyttötarkoituksen mukaan.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-slate-800 sm:text-base">
             Hoidot ovat saatavilla sekä vastaanotolla että kotikäynteinä
@@ -57,7 +57,7 @@ export default function HieronnatPage() {
             {/* 1. Klassinen kokovartalohieronta */}
             <article className="flex flex-col rounded-2xl border border-rose-50 bg-rose-50/60 p-5 shadow-sm">
               <div className="flex items-baseline justify-between gap-3">
-                <h3 className="text-lg font-semibold">
+                <h3 className="text-lg font-semibold text-slate-900">
                   Klassinen kokovartalohieronta
                 </h3>
                 <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-slate-700">
@@ -66,87 +66,94 @@ export default function HieronnatPage() {
               </div>
               <p className="mt-3 text-sm leading-relaxed text-slate-800">
                 Rauhallinen, koko kehon läpi käyvä hieronta, joka vapauttaa
-                yleisiä jännityksiä ja parantaa verenkiertoa.
+                yleisiä jännityksiä ja parantaa verenkiertoa päästä varpaisiin.
               </p>
               <p className="mt-2 text-xs font-medium uppercase tracking-[0.16em] text-slate-500">
-                Sopii erityisesti
+                Sopii sinulle, jos
               </p>
               <p className="mt-1 text-sm text-slate-800">
-                Sinulle, joka teet fyysistä työtä tai kaipaat kokonaisvaltaista
-                rentoutumista päästä varpaisiin.
+                teet fyysistä työtä tai kaipaat kokonaisvaltaista, kiireetöntä
+                rentoutumista koko keholle.
               </p>
             </article>
 
             {/* 2. Niska–hartiahieronta */}
             <article className="flex flex-col rounded-2xl border border-rose-50 bg-rose-50/60 p-5 shadow-sm">
               <div className="flex items-baseline justify-between gap-3">
-                <h3 className="text-lg font-semibold">Niska–hartiahieronta</h3>
+                <h3 className="text-lg font-semibold text-slate-900">
+                  Niska–hartiahieronta
+                </h3>
                 <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-slate-700">
                   45 min · 55 €
                 </span>
               </div>
               <p className="mt-3 text-sm leading-relaxed text-slate-800">
                 Kohdennettu hoito niskan, hartioiden ja yläselän alueelle.
-                Vapauttaa lukuisille toimistotyöläisille tutut jännitykset.
+                Vapauttaa toimistotyöstä ja staattisista asennoista tutut
+                jännitykset.
               </p>
               <p className="mt-2 text-xs font-medium uppercase tracking-[0.16em] text-slate-500">
-                Hyvä erityisesti
+                Sopii sinulle, jos
               </p>
               <p className="mt-1 text-sm text-slate-800">
-                Päätetyötä tekeville, päänsäryistä tai jumiutuneista hartioista
-                kärsiville – helpottaa usein myös pään ja käsien puutumisia.
+                teet päätetyötä, kärsit päänsärystä tai tunnet hartiat jatkuvasti
+                jumissa – hoito helpottaa usein myös pään ja käsien puutumisia.
               </p>
             </article>
 
             {/* 3. Selän tehohoito */}
             <article className="flex flex-col rounded-2xl border border-rose-50 bg-rose-50/60 p-5 shadow-sm">
               <div className="flex items-baseline justify-between gap-3">
-                <h3 className="text-lg font-semibold">Selän tehohoito</h3>
+                <h3 className="text-lg font-semibold text-slate-900">
+                  Selän tehohoito
+                </h3>
                 <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-slate-700">
                   60 min · 65 €
                 </span>
               </div>
               <p className="mt-3 text-sm leading-relaxed text-slate-800">
-                Syvempi hieronta, jossa käsitellään koko selän lihasketjut
-                lapaluiden ja alaselän alueella yhdistäen mobilisoivia otteita.
+                Syvempi hieronta, jossa käsitellään lapojen ja alaselän
+                lihasketjut mobilisoivia ja avaavia otteita hyödyntäen.
               </p>
               <p className="mt-2 text-xs font-medium uppercase tracking-[0.16em] text-slate-500">
-                Sopii erityisesti
+                Sopii sinulle, jos
               </p>
               <p className="mt-1 text-sm text-slate-800">
-                Alaselän ja lapojen kireyksistä kärsiville, esimerkiksi
-                autoilijoille, hoitoalan ammattilaisille ja raskaassa työssä
-                oleville.
+                alaselkä tai lapojen väli tuntuu jäykältä esimerkiksi
+                autoilun, hoitotyön tai muun fyysisen työn vuoksi.
               </p>
             </article>
 
             {/* 4. Urheiluhieronta */}
             <article className="flex flex-col rounded-2xl border border-rose-50 bg-rose-50/60 p-5 shadow-sm">
               <div className="flex items-baseline justify-between gap-3">
-                <h3 className="text-lg font-semibold">Urheiluhieronta</h3>
+                <h3 className="text-lg font-semibold text-slate-900">
+                  Urheiluhieronta
+                </h3>
                 <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-slate-700">
                   60 min · 70 €
                 </span>
               </div>
               <p className="mt-3 text-sm leading-relaxed text-slate-800">
-                Tehokas hoito, jossa yhdistyy klassinen hieronta,
-                lihastenvenytykset ja palauttavat tekniikat harjoittelua
+                Tehokas hieronta, jossa yhdistyy klassinen hieronta,
+                lihasten venytykset ja palauttavat tekniikat harjoittelua
                 tukemaan.
               </p>
               <p className="mt-2 text-xs font-medium uppercase tracking-[0.16em] text-slate-500">
-                Hyvä erityisesti
+                Sopii sinulle, jos
               </p>
               <p className="mt-1 text-sm text-slate-800">
-                Aktiiviliikkujille ja urheilijoille, jotka haluavat nopeuttaa
-                palautumista, ehkäistä vammoja ja pitää lihaksiston hyvässä
-                kunnossa.
+                liikut säännöllisesti ja haluat nopeuttaa palautumista,
+                ehkäistä rasitusvammoja ja pitää lihaksiston hyvässä kunnossa.
               </p>
             </article>
 
             {/* 5. Rentouttava aromahieronta */}
             <article className="flex flex-col rounded-2xl border border-rose-50 bg-rose-50/60 p-5 shadow-sm">
               <div className="flex items-baseline justify-between gap-3">
-                <h3 className="text-lg font-semibold">Rentouttava aromahieronta</h3>
+                <h3 className="text-lg font-semibold text-slate-900">
+                  Rentouttava aromahieronta
+                </h3>
                 <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-slate-700">
                   75 min · 79 €
                 </span>
@@ -157,19 +164,19 @@ export default function HieronnatPage() {
                 tukena.
               </p>
               <p className="mt-2 text-xs font-medium uppercase tracking-[0.16em] text-slate-500">
-                Sopii erityisesti
+                Sopii sinulle, jos
               </p>
               <p className="mt-1 text-sm text-slate-800">
-                Stressaantuneille ja univaikeuksista kärsiville – auttaa
-                rauhoittamaan hermostoa ja parantaa usein myös unen
-                laatua.
+                koet stressiä, univaikeuksia tai tarvitset hengähdyshetken
+                arjen keskelle – hoito auttaa usein myös unen laadun
+                paranemisessa.
               </p>
             </article>
 
             {/* 6. Päähieronta ja kasvojen rentoutus */}
             <article className="flex flex-col rounded-2xl border border-rose-50 bg-rose-50/60 p-5 shadow-sm">
               <div className="flex items-baseline justify-between gap-3">
-                <h3 className="text-lg font-semibold">
+                <h3 className="text-lg font-semibold text-slate-900">
                   Päähieronta ja kasvojen rentoutus
                 </h3>
                 <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-slate-700">
@@ -178,21 +185,23 @@ export default function HieronnatPage() {
               </div>
               <p className="mt-3 text-sm leading-relaxed text-slate-800">
                 Kevyt, mutta tehokas hoito pään, niskan, kasvojen ja
-                purentalihasten alueelle – usein miellyttävä myös migreeniherkille.
+                purentalihasten alueelle – usein miellyttävä myös
+                migreeniherkille.
               </p>
               <p className="mt-2 text-xs font-medium uppercase tracking-[0.16em] text-slate-500">
-                Hyvä erityisesti
+                Sopii sinulle, jos
               </p>
               <p className="mt-1 text-sm text-slate-800">
-                Heille, joilla on päänsärkyä, purentalihasjännityksiä,
-                hampaiden narskuttelua tai paljon henkistä kuormitusta.
+                kärsit päänsärystä, purentalihasjännityksistä, hampaiden
+                narskuttelusta tai paljon henkistä kuormitusta aiheuttavasta
+                arjesta.
               </p>
             </article>
 
             {/* 7. Jalkapohja- ja säärien hieronta */}
             <article className="flex flex-col rounded-2xl border border-rose-50 bg-rose-50/60 p-5 shadow-sm">
               <div className="flex items-baseline justify-between gap-3">
-                <h3 className="text-lg font-semibold">
+                <h3 className="text-lg font-semibold text-slate-900">
                   Jalkapohja- ja säärien hieronta
                 </h3>
                 <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-slate-700">
@@ -204,18 +213,18 @@ export default function HieronnatPage() {
                 pohkeisiin. Parantaa verenkiertoa ja keventää jalkojen tunnetta.
               </p>
               <p className="mt-2 text-xs font-medium uppercase tracking-[0.16em] text-slate-500">
-                Sopii erityisesti
+                Sopii sinulle, jos
               </p>
               <p className="mt-1 text-sm text-slate-800">
-                Seisomatyötä tekeville, paljon käveleville ja juoksijoille –
-                auttaa väsyneisiin ja turvonneisiin jalkoihin.
+                teet seisomatyötä, kävelet paljon tai juokset – hoito
+                helpottaa väsyneitä ja turvonneita jalkoja.
               </p>
             </article>
 
             {/* 8. Raskausajan lempeä hieronta */}
             <article className="flex flex-col rounded-2xl border border-rose-50 bg-rose-50/60 p-5 shadow-sm">
               <div className="flex items-baseline justify-between gap-3">
-                <h3 className="text-lg font-semibold">
+                <h3 className="text-lg font-semibold text-slate-900">
                   Raskausajan lempeä hieronta
                 </h3>
                 <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-slate-700">
@@ -227,18 +236,18 @@ export default function HieronnatPage() {
                 huomioidaan raskauden eri vaiheet ja kehon muuttuvat tarpeet.
               </p>
               <p className="mt-2 text-xs font-medium uppercase tracking-[0.16em] text-slate-500">
-                Hyvä erityisesti
+                Sopii sinulle, jos
               </p>
               <p className="mt-1 text-sm text-slate-800">
-                Selkä- ja lonkkakivuista, jalkojen turvotuksesta tai
-                yleisestä kuormituksesta kärsiville odottaville äideille.
+                kärsit selkä- ja lonkkakivuista, jalkojen turvotuksesta tai
+                yleisestä kuormituksesta raskauden aikana.
               </p>
             </article>
 
             {/* 9. Toimistotyöläisen palauttava hieronta */}
             <article className="flex flex-col rounded-2xl border border-rose-50 bg-rose-50/60 p-5 shadow-sm">
               <div className="flex items-baseline justify-between gap-3">
-                <h3 className="text-lg font-semibold">
+                <h3 className="text-lg font-semibold text-slate-900">
                   Toimistotyöläisen palauttava hieronta
                 </h3>
                 <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-slate-700">
@@ -251,11 +260,12 @@ export default function HieronnatPage() {
                 jännityksiin.
               </p>
               <p className="mt-2 text-xs font-medium uppercase tracking-[0.16em] text-slate-500">
-                Sopii erityisesti
+                Sopii sinulle, jos
               </p>
               <p className="mt-1 text-sm text-slate-800">
-                Pitkiä päiviä koneella työskenteleville – auttaa parantamaan
-                työergonomian vaikutuksia ja jaksamista arjessa.
+                teet pitkiä päiviä koneella ja haluat helpottaa
+                työergonomian aiheuttamia kireyksiä ja parantaa jaksamista
+                arjessa.
               </p>
             </article>
           </div>
@@ -275,6 +285,16 @@ export default function HieronnatPage() {
               sähköpostilla osoitteeseen{" "}
               <span className="font-semibold">MattiPartio@gmail.com</span>.
             </p>
+          </div>
+
+          {/* CTA – Kysyttävää? */}
+          <div className="mt-8 flex justify-center">
+            <a
+              href="/#yhteys"
+              className="inline-flex rounded-full bg-rose-500 px-6 py-2.5 text-sm font-medium text-white shadow-sm hover:bg-rose-600"
+            >
+              Kysyttävää? – Ota yhteyttä
+            </a>
           </div>
         </div>
       </section>
